@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Familia</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f7f7f7;
+      color: #1a252c;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    nav {
+      background-color: #1a2332;
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 100%;
+      max-width: 320px;
+      box-sizing: border-box;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #d4af37;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #1a2332;
+      margin: 10px 0;
+      text-transform: uppercase;
+    }
+
+    hr {
+      border: none;
+      height: 3px;
+      background-color: #d4af37;
+      width: 100%;
+      max-width: 320px;
+      margin: 10px 0 20px 0;
+    }
+
+    p, ul {
+      font-size: 1.2rem;
+      max-width: 320px;
+      width: 100%;
+      line-height: 1.5;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .foto-principal {
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      border-radius: 4px;
+      margin: 15px 0;
+    }
+
+    .redes-container {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .redes-container img {
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+    }
+
+    a.volver {
+      color: #1a2332;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="t02-inicio.html">INICIO</a>
+    <a href="t02-family.html">FAMILIA</a>
+    <a href="t02-contactos.html">CONTACTOS</a>
+    <a href="t04-articulo.html">Articulo</a>
+  </nav>
+
+  <h1>FAMILIA</h1>
+  <hr>
+
+  <p>esta es mi familia:</p>
+  <ul>
+    <li><b>padre:</b> juan perez</li>
+    <li><b>madre:</b> maria rodriguez</li>
+    <li><b>hermano:</b> carlos perez</li>
+  </ul>
+
+  <img class="foto-principal" src="img/ajedrez.jpg" alt="familia">
+  <br>
+  <a class="volver" href="t02-inicio.html">volver</a>
+
+  <hr>
+
+  <p><i>Rosa perez</i>, buscame en:</p>
+  <div class="redes-container">
+    <img src="img/logo_twitter.png" alt="twitter">
+    <img src="img/logo_facebook.png" alt="facebook">
+    <img src="img/logo_instagram.png" alt="instagram">
+    <img src="img/logo_whatsapp.png" alt="whatsapp">
+  </div>
+
+</body>
+</html>
