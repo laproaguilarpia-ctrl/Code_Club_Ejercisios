@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EquiFuturo - Nosotros</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Estilos CSS Unificados -->
+  <style>
+    :root {
+      --color-principal: #4a2e69;  /* Púrpura elegante oscuro */
+      --color-secundario: #6f42c1; /* Violeta acento */
+      --color-hover: #36204d;      /* Oscuro para interacción */
+    }
+
+    /* Estilos de la barra de navegación */
+    .navbar-elegante {
+      background-color: var(--color-principal) !important;
+    }
+
+    /* Color para títulos destacados */
+    .text-purple {
+      color: var(--color-principal) !important;
+    }
+
+    /* Botón elegante */
+    .btn-purple {
+      background-color: var(--color-principal);
+      color: #ffffff;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease-in-out;
+    }
+
+    .btn-purple:hover {
+      background-color: var(--color-hover);
+      color: #ffffff;
+    }
+
+    /* Estructura general */
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    img {
+      max-height: 380px;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .card {
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado y Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-elegante shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">⚖️ EquiFuturo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contenido Principal -->
+  <main class="container my-5">
+    <div class="text-center mb-5">
+      <h1 class="fw-bold text-purple">Sobre EquiFuturo</h1>
+      <p class="text-muted">Una iniciativa comprometida con el cambio social e inclusivo.</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-md-6">
+        <div class="card h-100 border-0 shadow-sm p-3">
+          <div class="card-body">
+            <h3 class="card-title text-purple">¿Quiénes somos?</h3>
+            <p class="card-text">Somos una organización enfocada en capacitar, educar y sensibilizar sobre la importancia de construir espacios seguros y equitativos en empresas, escuelas y comunidades.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100 border-0 shadow-sm p-3">
+          <div class="card-body">
+            <h3 class="card-title text-purple">Compromiso ODS 5</h3>
+            <p class="card-text">Nos alineamos directamente con las metas de la Agenda 2030 de la ONU para asegurar la participación plena y efectiva de las mujeres y la igualdad de oportunidades de liderazgo a todos los niveles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center">
+      <img src="genero.2" alt="Nuestro equipo" class="img-fluid rounded shadow-sm mb-4">
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-auto">
+    <p class="m-0">&copy; 2026 EquiFuturo - Proyecto Code Club</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
